@@ -168,7 +168,10 @@ nav .btn{min-height:42px;padding:0 16px;font-size:14px}
 .gal{background:var(--green);color:#fff;padding:clamp(56px,8vw,96px) 0}
 .gal .head p{color:#d9e6dd}
 .strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.strip img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px}
+.strip a{display:block;border-radius:16px;overflow:hidden}
+.strip img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .35s}
+.strip a:hover img,.strip a:focus-visible img{transform:scale(1.04)}
+.strip a:focus-visible{outline:3px solid #ff7cbd;outline-offset:3px}
 @media(max-width:600px){.strip{grid-template-columns:minmax(0,1fr)}}
 .gal .btn{margin-top:28px;background:#fff;color:var(--green)}
 </style>
@@ -179,9 +182,9 @@ nav .btn{min-height:42px;padding:0 16px;font-size:14px}
       <p>Uñas a mano alzada, cabello brillante y cada detalle cuidado. Mira más en nuestro Instagram.</p>
     </div>
     <div class="strip">
-      <img src="img/unas-1.jpg" alt="Uñas almendradas con flores rojas y líneas doradas" loading="lazy">
-      <img src="img/salon-2.jpg" alt="Cabello negro largo y liso frente al letrero del salón" loading="lazy">
-      <img src="img/manicura.jpg" alt="Mano con uñas rosadas decoradas con lunares y rayas" loading="lazy">
+      <a href="https://www.instagram.com/glamsessionpty" target="_blank" rel="noopener" aria-label="Ver más trabajos en Instagram"><img src="img/unas-1.jpg" alt="Uñas almendradas con flores rojas y líneas doradas" loading="lazy"></a>
+      <a href="https://www.instagram.com/glamsessionpty" target="_blank" rel="noopener" aria-label="Ver más trabajos en Instagram"><img src="img/salon-2.jpg" alt="Cabello negro largo y liso frente al letrero del salón" loading="lazy"></a>
+      <a href="https://www.instagram.com/glamsessionpty" target="_blank" rel="noopener" aria-label="Ver más trabajos en Instagram"><img src="img/manicura.jpg" alt="Mano con uñas rosadas decoradas con lunares y rayas" loading="lazy"></a>
     </div>
     <a class="btn" href="https://www.instagram.com/glamsessionpty" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@glamsessionpty</a>
   </div>
